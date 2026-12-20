@@ -1,0 +1,1032 @@
+[
+  {
+    "id": 1,
+    "title": "Senior React Engineer",
+    "location": "London",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Next.js"
+    ],
+    "description": "Join the team rebuilding a cultural membership platform. You'll shape the member dashboard and help independent venues manage memberships during busy events.",
+    "responsibilities": [
+      "Build accessible account and membership journeys.",
+      "Pair with the design team to improve the component library."
+    ],
+    "requirements": [
+      "Experience shipping a TypeScript web app with React.",
+      "Confidence testing keyboard navigation and form errors."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Full-Stack Product Engineer",
+    "location": "Manchester",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Next.js",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "description": "Work on a booking platform used by independent galleries. Own small features from discovery through release and follow their impact with the client team.",
+    "responsibilities": [
+      "Build booking and availability features across the application.",
+      "Improve the reporting tools gallery staff use each week."
+    ],
+    "requirements": [
+      "Experience building with Next.js and a relational database.",
+      "A practical approach to validating changes before release."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Backend API Engineer",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "description": "Build the API that powers an events marketplace. The team is consolidating integrations so organisers can publish schedules and process bookings reliably.",
+    "responsibilities": [
+      "Design typed endpoints and document their behaviour.",
+      "Make background imports safe to retry."
+    ],
+    "requirements": [
+      "Experience maintaining a production Node.js API.",
+      "Comfort with SQL queries, transactions, and schema changes."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Angular Frontend Engineer",
+    "location": "Dubai, UAE",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Angular",
+      "TypeScript",
+      "RxJS"
+    ],
+    "description": "Improve a logistics dashboard used by an operations team to track shipments and investigate exceptions.",
+    "responsibilities": [
+      "Build accessible views for shipment status and exception handling.",
+      "Reduce unnecessary subscriptions and rendering in busy screens."
+    ],
+    "requirements": [
+      "Professional Angular and TypeScript experience.",
+      "Familiarity with RxJS streams and testable component design."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Node.js Platform Engineer",
+    "location": "Bristol",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Node.js",
+      "AWS",
+      "PostgreSQL"
+    ],
+    "description": "Help maintain a shared backend for a group of subscription products. Focus on reliability and on making operational work easier for the delivery teams.",
+    "responsibilities": [
+      "Improve retry handling for background jobs.",
+      "Add useful alerts and metrics for API and database failures."
+    ],
+    "requirements": [
+      "Experience operating Node.js services in AWS.",
+      "A working knowledge of PostgreSQL and production incident response."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Mobile App Developer",
+    "location": "Bengaluru, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React Native",
+      "Expo",
+      "TypeScript"
+    ],
+    "description": "Build a companion app that helps festival visitors plan sessions and find their way around unfamiliar venues.",
+    "responsibilities": [
+      "Ship accessible schedules that work with intermittent connectivity.",
+      "Coordinate Android and iOS releases with the product team."
+    ],
+    "requirements": [
+      "Experience releasing a React Native app using Expo.",
+      "Comfort testing layouts and navigation across device sizes."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Platform Reliability Engineer",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "techStack": [
+      "AWS",
+      "Terraform",
+      "Kubernetes"
+    ],
+    "description": "Help delivery teams make releases predictable for a collection of services that handle seasonal traffic spikes.",
+    "responsibilities": [
+      "Standardise infrastructure modules and deployment checks.",
+      "Create alerts that link common failures to actionable runbooks."
+    ],
+    "requirements": [
+      "Production Kubernetes and Terraform experience.",
+      "An ability to explain reliability trade-offs to application teams."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Frontend Accessibility Engineer",
+    "location": "Bristol",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "Playwright"
+    ],
+    "description": "Improve a public information service used by people with a wide range of devices and assistive technologies.",
+    "responsibilities": [
+      "Audit key journeys for keyboard and screen-reader usability.",
+      "Build regression checks for the accessibility issues you fix."
+    ],
+    "requirements": [
+      "Experience improving accessibility in React applications.",
+      "Comfort tracing issues through markup, focus, and styling."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Senior Java Engineer",
+    "location": "London",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL"
+    ],
+    "description": "Help a research organisation replace brittle internal services with a reliable set of APIs for study enrolment and reporting.",
+    "responsibilities": [
+      "Build Spring Boot services around existing domain rules.",
+      "Introduce safe data changes and document service behaviour."
+    ],
+    "requirements": [
+      "Experience maintaining Java backend services.",
+      "Confidence with relational modelling and integration tests."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Product Designer",
+    "location": "Edinburgh",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Figma",
+      "Design Systems",
+      "Prototyping"
+    ],
+    "description": "Design the way members discover and reserve spaces in a community venues network. Work directly with the studio's researchers and engineers.",
+    "responsibilities": [
+      "Prototype booking journeys and test them with venue staff.",
+      "Turn recurring patterns into accessible Figma components."
+    ],
+    "requirements": [
+      "A portfolio that shows how you turn research into decisions.",
+      "Experience collaborating with engineers through delivery."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Python Backend Engineer",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "Redis"
+    ],
+    "description": "Develop integrations for a digital publisher that brings together content and subscriber information from several systems.",
+    "responsibilities": [
+      "Build FastAPI endpoints and dependable synchronisation jobs.",
+      "Add metrics and tests for the most failure-prone integrations."
+    ],
+    "requirements": [
+      "Experience building and operating Python APIs.",
+      "Familiarity with Redis and background job patterns."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Data Engineer",
+    "location": "Dubai, UAE",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Python",
+      "SQL",
+      "Airflow"
+    ],
+    "description": "Build reporting pipelines for a regional retailer. The team needs consistent answers about product availability and order fulfilment across sales channels.",
+    "responsibilities": [
+      "Design reproducible Airflow jobs for sales and operations data.",
+      "Add reconciliation checks to catch missing or duplicate records."
+    ],
+    "requirements": [
+      "Strong Python and SQL skills.",
+      "Experience maintaining scheduled data pipelines in production."
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Staff Frontend Engineer",
+    "location": "London",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "Next.js",
+      "TypeScript"
+    ],
+    "description": "Guide frontend work across a network of public-facing sites. Own the technical decisions that keep common features reusable as more teams adopt them.",
+    "responsibilities": [
+      "Set accessibility and performance standards for shared components.",
+      "Review architecture proposals and help teams ship incremental changes."
+    ],
+    "requirements": [
+      "Experience designing frontend architecture across multiple applications.",
+      "A track record of mentoring engineers and improving delivery."
+    ]
+  },
+  {
+    "id": 14,
+    "title": "iOS Developer",
+    "location": "New York, USA",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Swift",
+      "SwiftUI",
+      "Xcode"
+    ],
+    "description": "Build features for a mobile reading app where subscribers discover new essays, save articles, and continue reading offline.",
+    "responsibilities": [
+      "Create responsive SwiftUI views for the library and reading experience.",
+      "Improve offline downloads and diagnose device-specific issues."
+    ],
+    "requirements": [
+      "Experience shipping an iOS app with Swift.",
+      "Comfort debugging state and persistence on real devices."
+    ]
+  },
+  {
+    "id": 15,
+    "title": "QA Automation Engineer",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Playwright",
+      "TypeScript",
+      "GitHub Actions"
+    ],
+    "description": "Help product teams catch important regressions in checkout, onboarding, and account flows before they reach clients.",
+    "responsibilities": [
+      "Write focused browser tests around high-value user journeys.",
+      "Speed up CI feedback and investigate flaky checks promptly."
+    ],
+    "requirements": [
+      "Hands-on Playwright or comparable browser-testing experience.",
+      "An ability to turn loosely reported issues into reproducible cases."
+    ]
+  },
+  {
+    "id": 16,
+    "title": ".NET Applications Engineer",
+    "location": "Bristol",
+    "employmentType": "Full-time",
+    "techStack": [
+      "C#",
+      ".NET",
+      "SQL Server"
+    ],
+    "description": "Maintain and extend an operations application that helps charities allocate volunteers and track scheduled activities.",
+    "responsibilities": [
+      "Build scheduling and notification features in the existing application.",
+      "Improve slow SQL queries in the administrative reporting screens."
+    ],
+    "requirements": [
+      "Experience working on a production .NET application.",
+      "Confidence reviewing SQL changes and writing integration tests."
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Full-Stack Vue Developer",
+    "location": "Manchester",
+    "employmentType": "Contract",
+    "techStack": [
+      "Vue.js",
+      "Node.js",
+      "MySQL"
+    ],
+    "description": "Work with a small team improving a catalogue where customers search specialist products and request quotes.",
+    "responsibilities": [
+      "Build Vue.js interfaces for product search and comparison.",
+      "Extend the quote API and improve validation across the flow."
+    ],
+    "requirements": [
+      "Experience delivering a Vue.js and Node.js feature end to end.",
+      "Familiarity with relational databases and production debugging."
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Junior Frontend Developer",
+    "location": "Bengaluru, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "HTML",
+      "CSS"
+    ],
+    "description": "Join the studio team maintaining websites for arts organisations. You'll build accessible features with support from a dedicated mentor.",
+    "responsibilities": [
+      "Build responsive pages from supplied designs.",
+      "Pair on browser bugs and take part in code reviews."
+    ],
+    "requirements": [
+      "A grounding in semantic HTML, CSS, and JavaScript.",
+      "Curiosity about how people use the web with different devices."
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Senior Node.js Developer",
+    "location": "Pune, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Node.js",
+      "NestJS",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "description": "Own API features for an internal procurement product used by teams across several offices.",
+    "responsibilities": [
+      "Model approvals and auditing in the service layer.",
+      "Make integration jobs easier to monitor and retry."
+    ],
+    "requirements": [
+      "Experience shipping production Node.js services.",
+      "Strong TypeScript skills and an understanding of SQL transactions."
+    ]
+  },
+  {
+    "id": 20,
+    "title": "React Dashboard Engineer",
+    "location": "Dubai, UAE",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "TanStack Query",
+      "REST"
+    ],
+    "description": "Help a logistics team turn hundreds of incoming alerts into a manageable dashboard for daily operations.",
+    "responsibilities": [
+      "Build triage views with accessible filters and status feedback.",
+      "Improve how the UI fetches and refreshes frequently changing records."
+    ],
+    "requirements": [
+      "Experience building React dashboards with typed APIs.",
+      "Confidence handling slow requests, empty states, and failures."
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Next.js Commerce Engineer",
+    "location": "New York, USA",
+    "employmentType": "Contract",
+    "techStack": [
+      "Next.js",
+      "React",
+      "Shopify",
+      "GraphQL"
+    ],
+    "description": "Improve a commerce storefront for an independent retailer ahead of a seasonal campaign.",
+    "responsibilities": [
+      "Build fast collection pages and maintain the headless storefront integration.",
+      "Instrument customer journeys to measure rendering and navigation performance."
+    ],
+    "requirements": [
+      "Experience with Next.js and headless commerce.",
+      "Confidence debugging GraphQL requests and storefront caching."
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Python Data Platform Engineer",
+    "location": "Hyderabad, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Python",
+      "Airflow",
+      "dbt",
+      "SQL"
+    ],
+    "description": "Build reliable datasets for reporting on transport and customer service performance.",
+    "responsibilities": [
+      "Create incremental transformations with clear data definitions.",
+      "Add freshness checks and diagnose failed pipeline runs."
+    ],
+    "requirements": [
+      "Experience writing SQL transformations and Python orchestration.",
+      "Comfort reasoning about late records and data quality."
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Java Backend Developer",
+    "location": "London",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "PostgreSQL"
+    ],
+    "description": "Build services for a ticketing system that syncs availability across partner sites.",
+    "responsibilities": [
+      "Design event-driven booking updates with safe retry behaviour.",
+      "Write integration tests for frequently changing booking rules."
+    ],
+    "requirements": [
+      "Strong Java and Spring Boot experience.",
+      "An understanding of asynchronous messaging and relational modelling."
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Cloud DevOps Engineer",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "techStack": [
+      "AWS",
+      "Terraform",
+      "Docker",
+      "GitHub Actions"
+    ],
+    "description": "Make releases safer and more repeatable for a studio that maintains dozens of small services.",
+    "responsibilities": [
+      "Maintain versioned infrastructure and shared deployment workflows.",
+      "Improve staging environment setup and document rollback steps."
+    ],
+    "requirements": [
+      "Hands-on experience with infrastructure as code in AWS.",
+      "Comfort supporting delivery teams during releases."
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Rust Backend Engineer",
+    "location": "Berlin, Germany",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Rust",
+      "Tokio",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "description": "Develop a service that prepares media metadata for independent publishers with large archives.",
+    "responsibilities": [
+      "Build asynchronous processing workers and expose job status to clients.",
+      "Track execution time and memory use in the import pipeline."
+    ],
+    "requirements": [
+      "Experience writing reliable Rust services or asynchronous systems.",
+      "A practical approach to profiling, SQL, and automated tests."
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Go Services Engineer",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "techStack": [
+      "Go",
+      "gRPC",
+      "PostgreSQL",
+      "Kubernetes"
+    ],
+    "description": "Build internal services for a client that tracks collections and exhibit loans across museums.",
+    "responsibilities": [
+      "Define gRPC contracts and make caller failures easier to diagnose.",
+      "Maintain deployment instrumentation and improve request timeouts."
+    ],
+    "requirements": [
+      "Experience writing and operating Go services.",
+      "Familiarity with structured logging and relational data."
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Android Developer",
+    "location": "Pune, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Room",
+      "REST"
+    ],
+    "description": "Extend an offline-friendly Android app for a team that carries out venue and equipment inspections.",
+    "responsibilities": [
+      "Build Compose screens for inspections and draft notes.",
+      "Improve local storage and reconnect behaviour after field visits."
+    ],
+    "requirements": [
+      "Experience delivering features with Kotlin and Compose.",
+      "Comfort diagnosing intermittent mobile and network behaviour."
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Flutter Developer",
+    "location": "Abu Dhabi, UAE",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "REST"
+    ],
+    "description": "Build a single mobile app for event organisers to manage sessions and check visitors in quickly.",
+    "responsibilities": [
+      "Ship reusable Flutter widgets for scanning and attendee lookup.",
+      "Improve sync and error feedback when venue Wi-Fi is unreliable."
+    ],
+    "requirements": [
+      "Experience building and releasing Flutter applications.",
+      "Confidence writing understandable tests for mobile flows."
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Frontend Platform Engineer",
+    "location": "Bristol",
+    "employmentType": "Full-time",
+    "techStack": [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Storybook"
+    ],
+    "description": "Help product teams release new websites with a consistent set of tested, accessible UI primitives.",
+    "responsibilities": [
+      "Publish reusable components and improve library documentation.",
+      "Tighten build feedback and help teams migrate off duplicate patterns."
+    ],
+    "requirements": [
+      "Experience maintaining a React component library.",
+      "Strong TypeScript, CSS, and browser debugging skills."
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Web Performance Specialist",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "techStack": [
+      "Next.js",
+      "Lighthouse",
+      "TypeScript",
+      "Web Vitals"
+    ],
+    "description": "Help an editorial client understand why its articles feel slow on older phones and make targeted improvements.",
+    "responsibilities": [
+      "Measure representative pages and fix costly client-side work.",
+      "Put lightweight performance checks in place for future releases."
+    ],
+    "requirements": [
+      "Experience measuring and improving real-world web performance.",
+      "Comfort relating browser traces to practical code changes."
+    ]
+  },
+  {
+    "id": 31,
+    "title": "GraphQL Backend Engineer",
+    "location": "Toronto, Canada",
+    "employmentType": "Full-time",
+    "techStack": [
+      "GraphQL",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "description": "Support a marketplace that gives clients a unified view of inventory, suppliers, and product availability.",
+    "responsibilities": [
+      "Design evolving GraphQL schemas that existing consumers can adopt gradually.",
+      "Set limits and add diagnostics for expensive resolver paths."
+    ],
+    "requirements": [
+      "Experience maintaining a GraphQL API in production.",
+      "An understanding of data loading and SQL performance."
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Database Engineer",
+    "location": "Manchester",
+    "employmentType": "Full-time",
+    "techStack": [
+      "PostgreSQL",
+      "SQL",
+      "Python",
+      "AWS"
+    ],
+    "description": "Improve database reliability and reporting performance for a suite of membership and billing tools.",
+    "responsibilities": [
+      "Review slow queries and measure the effect of index changes.",
+      "Improve how the team tests schema changes and restores backups."
+    ],
+    "requirements": [
+      "Strong PostgreSQL query tuning and operational experience.",
+      "An ability to explain data changes and recovery approaches clearly."
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Quality Engineer",
+    "location": "Bengaluru, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Cypress",
+      "TypeScript",
+      "REST",
+      "GitHub Actions"
+    ],
+    "description": "Work with a delivery team launching a portal used by small businesses to manage subscriptions.",
+    "responsibilities": [
+      "Build a focused regression suite for account and billing journeys.",
+      "Improve the team's issue reports and investigate unstable checks."
+    ],
+    "requirements": [
+      "Experience testing web applications with Cypress or a similar tool.",
+      "Confidence checking API behaviour as well as the browser UI."
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Vue.js UI Engineer",
+    "location": "Remote",
+    "employmentType": "Part-time",
+    "techStack": [
+      "Vue.js",
+      "TypeScript",
+      "Pinia",
+      "CSS"
+    ],
+    "description": "Help a small planning application become easier for community organisers to use on phones and tablets.",
+    "responsibilities": [
+      "Rework core screens using accessible Vue components.",
+      "Simplify shared state and document interface patterns for contributors."
+    ],
+    "requirements": [
+      "Experience building with Vue.js and TypeScript.",
+      "Attention to keyboard usability and responsive layout."
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Next.js Publishing Engineer",
+    "location": "Edinburgh",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Sanity",
+      "React"
+    ],
+    "description": "Build editorial sites for a science publisher that needs flexible templates and reliable content preview.",
+    "responsibilities": [
+      "Create reusable article blocks and integrate content previews.",
+      "Review rendering strategies with editors and product leads."
+    ],
+    "requirements": [
+      "Experience with Next.js and a headless CMS.",
+      "An understanding of editorial workflows and accessible page structure."
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Senior Software Engineer, Payments",
+    "location": "New York, USA",
+    "employmentType": "Full-time",
+    "techStack": [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Stripe"
+    ],
+    "description": "Maintain checkout and payment workflows for a subscription product used by small organisations.",
+    "responsibilities": [
+      "Make billing events idempotent and easier to investigate.",
+      "Build reconciliation reports and verify payment state changes."
+    ],
+    "requirements": [
+      "Experience owning a payment or event-driven backend integration.",
+      "Confidence with transactions, automated tests, and operational alerts."
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Machine Learning Engineer",
+    "location": "Hyderabad, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "Docker"
+    ],
+    "description": "Build a service that classifies editorial content so publishing teams can review and organise it faster.",
+    "responsibilities": [
+      "Package models behind a typed API and monitor response quality.",
+      "Develop evaluation datasets from editorial feedback."
+    ],
+    "requirements": [
+      "Experience deploying Python models to a usable service.",
+      "Comfort measuring quality and tracking model regressions."
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Applied AI Product Engineer",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "React"
+    ],
+    "description": "Build internal tools that help researchers search and summarise documents with clear links back to the source material.",
+    "responsibilities": [
+      "Design document retrieval and build a readable evidence view.",
+      "Create regression examples and test failure cases with researchers."
+    ],
+    "requirements": [
+      "Experience building full-stack products with Python and TypeScript.",
+      "An understanding of evaluation for search or language model features."
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Analytics Engineer",
+    "location": "London",
+    "employmentType": "Full-time",
+    "techStack": [
+      "dbt",
+      "SQL",
+      "BigQuery",
+      "Looker"
+    ],
+    "description": "Make product and audience metrics easier for publishing teams to reconcile and use in everyday decisions.",
+    "responsibilities": [
+      "Define reusable models and document their assumptions.",
+      "Improve tests around recurring reports and data feed interruptions."
+    ],
+    "requirements": [
+      "Strong SQL and dimensional modelling skills.",
+      "Experience working with analysts and business stakeholders."
+    ]
+  },
+  {
+    "id": 40,
+    "title": "React Native Release Engineer",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "techStack": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "GitHub Actions"
+    ],
+    "description": "Help a mobile product team reduce release friction as it starts shipping weekly updates.",
+    "responsibilities": [
+      "Automate repeatable build and release tasks for Android and iOS.",
+      "Instrument build failures and improve the team's release documentation."
+    ],
+    "requirements": [
+      "Experience releasing Expo or React Native applications.",
+      "Comfort debugging CI and mobile signing configuration."
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Accessibility Product Designer",
+    "location": "Manchester",
+    "employmentType": "Part-time",
+    "techStack": [
+      "Figma",
+      "Design Systems",
+      "User Research"
+    ],
+    "description": "Work with a public-service product team to make common flows easier for people using keyboard and assistive technology.",
+    "responsibilities": [
+      "Design and test accessible patterns with real users.",
+      "Document focus, feedback, and validation expectations for engineers."
+    ],
+    "requirements": [
+      "Experience improving public-facing digital services.",
+      "A portfolio that shows inclusive research and clear design decisions."
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Frontend Engineer, Forms",
+    "location": "Abu Dhabi, UAE",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "React Hook Form",
+      "Zod"
+    ],
+    "description": "Build reliable multi-step forms for a support service where users often start on mobile and return later.",
+    "responsibilities": [
+      "Design clear validation and recovery for interrupted form submissions.",
+      "Build shared input patterns with strong keyboard and screen-reader support."
+    ],
+    "requirements": [
+      "Experience implementing complex React forms.",
+      "An understanding of validation, accessible labelling, and form state."
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Integration Engineer",
+    "location": "London",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Node.js",
+      "TypeScript",
+      "REST",
+      "AWS"
+    ],
+    "description": "Build connections between a venue management product and the systems its clients already use for sales and scheduling.",
+    "responsibilities": [
+      "Implement and monitor scheduled imports from partner APIs.",
+      "Document retry behaviour and make support cases easier to diagnose."
+    ],
+    "requirements": [
+      "Experience implementing API integrations in Node.js.",
+      "Comfort handling webhooks, pagination, and transient failures."
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Infrastructure Engineer",
+    "location": "Bengaluru, India",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Kubernetes",
+      "Terraform",
+      "Prometheus",
+      "Grafana"
+    ],
+    "description": "Help a SaaS team improve visibility into how customer-facing services behave under different workloads.",
+    "responsibilities": [
+      "Build service dashboards and tune alert thresholds with application teams.",
+      "Maintain reusable deployment and environment configuration."
+    ],
+    "requirements": [
+      "Hands-on Kubernetes and infrastructure-as-code experience.",
+      "An ability to trace operational issues through logs, metrics, and events."
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Senior UX Engineer",
+    "location": "London",
+    "employmentType": "Contract",
+    "techStack": [
+      "React",
+      "TypeScript",
+      "CSS",
+      "Figma"
+    ],
+    "description": "Bridge design and engineering on an interactive cultural website that has to work across a wide variety of devices.",
+    "responsibilities": [
+      "Prototype interactions and turn approved patterns into accessible components.",
+      "Review typography, motion, and layout with designers in the browser."
+    ],
+    "requirements": [
+      "Experience delivering design-led websites with React.",
+      "Confidence implementing responsive layouts and reduced-motion styles."
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Node.js Observability Engineer",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Node.js",
+      "TypeScript",
+      "OpenTelemetry",
+      "Docker"
+    ],
+    "description": "Introduce practical tracing and logging for a collection of services whose failures are hard to connect across teams.",
+    "responsibilities": [
+      "Add consistent request tracing and link logs to actionable context.",
+      "Help teams identify which alerts reflect real user problems."
+    ],
+    "requirements": [
+      "Experience instrumenting Node.js applications.",
+      "Familiarity with distributed tracing and incident investigation."
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Full-Stack Supabase Engineer",
+    "location": "Edinburgh",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Next.js",
+      "Supabase",
+      "PostgreSQL",
+      "TypeScript"
+    ],
+    "description": "Develop a collaboration tool for small research teams that need simple ways to organise and share project notes.",
+    "responsibilities": [
+      "Build note and workspace features with appropriately scoped access.",
+      "Keep database changes reviewable and test important access rules."
+    ],
+    "requirements": [
+      "Experience with Next.js and PostgreSQL-backed applications.",
+      "Comfort testing authorisation and handling concurrent edits."
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Senior Angular Developer",
+    "location": "Dubai, UAE",
+    "employmentType": "Contract",
+    "techStack": [
+      "Angular",
+      "TypeScript",
+      "NgRx",
+      "Jest"
+    ],
+    "description": "Help a client finish a fleet-management application and prepare its main reporting features for handover.",
+    "responsibilities": [
+      "Stabilise shared state and improve route-level loading feedback.",
+      "Add tests around scheduling and reporting regressions."
+    ],
+    "requirements": [
+      "Strong Angular and TypeScript experience.",
+      "An ability to maintain an existing application under changing requirements."
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Product Engineer, Developer Tools",
+    "location": "San Francisco, USA",
+    "employmentType": "Full-time",
+    "techStack": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "GitHub Actions"
+    ],
+    "description": "Build internal workflows that help engineers create new services and identify issues before deployment.",
+    "responsibilities": [
+      "Create a clear interface for scaffolding and status feedback.",
+      "Build small API integrations with existing engineering workflows."
+    ],
+    "requirements": [
+      "Experience developing internal tools or product features with TypeScript.",
+      "Comfort working with CI and writing practical documentation."
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Junior QA Automation Developer",
+    "location": "Bristol",
+    "employmentType": "Full-time",
+    "techStack": [
+      "Playwright",
+      "TypeScript",
+      "Git"
+    ],
+    "description": "Join the studio's quality team and help protect the main user journeys of client applications during frequent releases.",
+    "responsibilities": [
+      "Pair with a mentor to automate browser checks for high-value journeys.",
+      "Reproduce reported issues and keep test data readable."
+    ],
+    "requirements": [
+      "A grounding in JavaScript or TypeScript and Git.",
+      "Curiosity about testing web applications across browsers."
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --font-heading: "Instrument Serif", Georgia, serif;
+  --font-body: "Instrument Sans Variable", "Instrument Sans", system-ui, sans-serif;
+  --color-surface: #f7f5ef;
+  --color-ink: #24231f;
+  --color-muted: #605e59;
+  --color-accent: #993d2a;
+  --color-accent-hover: #7f2a19;
+  --color-on-accent: #fff;
+  --color-subtle: #f5f0e9;
+  --color-input: #fefcf9;
+  --color-outline: #aeaba5;
+  --color-divider: #cac6c0;
+  --color-error: #ba1a1a;
+  --color-scrim: rgb(36 35 31 / 50%);
+  --color-skeleton: #e8e3db;
+  --content-width: 70rem;
+  --reading-width: 40rem;
+  --page-gutter: clamp(1.25rem, 4vw, 2rem);
+  --radius: 2px;
+  --control-height: 2.75rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-section: 2.5rem;
+  --transition: 120ms ease-out;
+  --surface-animation: 180ms ease-out;
+  --size-heading: clamp(2rem, 4vw, 3rem);
+  --size-job-title: clamp(1.125rem, 2vw, 1.25rem);
+  --size-body: 0.9375rem;
+  --size-small: 0.875rem;
+  --size-label: 0.75rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: var(--size-body)/1.5 var(--font-body);
+}
+
+h1,
+h2,
+p,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+a {
+  color: inherit;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: 0ms;
+    --surface-animation: 0ms;
+  }
+}

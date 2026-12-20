@@ -1,0 +1,27 @@
+.placeholder {
+  display: block;
+  border-radius: var(--radius);
+  background: var(--color-skeleton);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .placeholder {
+    background-image: linear-gradient(
+      100deg,
+      transparent 38%,
+      var(--color-surface) 50%,
+      transparent 62%
+    );
+    background-size: 250% 100%;
+    animation: shimmer 1.4s ease-in-out infinite;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0 0;
+  }
+}
