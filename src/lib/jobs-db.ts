@@ -26,7 +26,8 @@ let database: DatabaseSync | undefined;
 function openDatabase() {
   if (database) return database;
 
-  const path = process.env.FIELDWORK_DB_PATH || resolve(".data", "fieldwork.sqlite");
+  const dataDirectory = process.env.RAILWAY_VOLUME_MOUNT_PATH || ".data";
+  const path = process.env.FIELDWORK_DB_PATH || resolve(dataDirectory, "fieldwork.sqlite");
   if (path !== ":memory:") mkdirSync(dirname(path), { recursive: true });
 
   const db = new DatabaseSync(path, { timeout: 5_000 });

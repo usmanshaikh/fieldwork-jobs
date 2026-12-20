@@ -13,6 +13,14 @@ npm run dev
 
 Open [localhost:3000](http://localhost:3000). The first request creates `.data/fieldwork.sqlite` and seeds it from the 50 sample roles in `src/data/jobs.json`. New listings persist between restarts. The database is created locally and is excluded from version control.
 
+## Deploy on Railway
+
+1. Connect the GitHub repo to a Railway service. Railpack reads `.node-version` and uses the existing build and start scripts.
+2. Attach a persistent volume to the app service at `/data`. The app automatically puts `fieldwork.sqlite` on the mounted volume and seeds an empty database with 50 jobs.
+3. Generate a domain under **Settings → Public Networking**.
+
+To set a database path explicitly, use the service’s **Variables** tab and add `FIELDWORK_DB_PATH=/data/fieldwork.sqlite`. This takes priority over the volume’s detected path. [Railway variables](https://docs.railway.com/variables) · [Railway volumes](https://docs.railway.com/volumes)
+
 ## Try the job board
 
 1. Search for **Engineer** on Open roles, then check **React** and **Bristol**. Open a result and use **Back to open roles**.
