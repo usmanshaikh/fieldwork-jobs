@@ -2,6 +2,8 @@
 
 A small job board for a fictional UK digital agency, built with Next.js App Router, TypeScript, SCSS Modules, React Hook Form, Zod, and SQLite.
 
+[Live preview](https://fieldwork-jobs-production.up.railway.app/)
+
 ## Run locally
 
 Use Node.js 24.4 or newer and npm.
