@@ -69,6 +69,7 @@ The API tests use an isolated SQLite database to check validation, request limit
 - Add sign-in with separate permissions for staff and applicants. Staff could post, edit, close, or delete job listings.
 - Let applicants submit applications from their accounts and track their status. Send a confirmation email once an application is saved.
 - Move job listings, accounts, and applications to PostgreSQL and manage the schema and queries with Prisma.
+- Move job filtering and pagination to the database as the list grows, using cursor pagination to fetch the next set of matching roles.
 - Add end-to-end browser tests for publishing a job, finding it through the filters, and submitting an application.
 
 **Time spent:** About 4 hours, including Stitch design, implementation, testing, and refinements.

@@ -25,6 +25,7 @@ const bulletHint = "Enter one item per line. Each line becomes a bullet.";
 const saveError = "Couldn’t save the job. Try again.";
 const otherLocationOption = "__other_location__";
 
+/** Manages form inputs and shows validation errors from the client or API. */
 export function AddJobForm({
   techOptions,
   locationOptions,
@@ -63,6 +64,7 @@ export function AddJobForm({
     return () => setUseOtherLocation(false);
   }, [reset]);
 
+  /** Posts the job and opens its detail page on success. */
   const submit = async (job: NewJob) => {
     try {
       const response = await fetch("/api/jobs", {

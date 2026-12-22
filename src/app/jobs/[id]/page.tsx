@@ -12,6 +12,7 @@ import ui from "@/styles/ui.module.scss";
 
 export const metadata: Metadata = { title: "Job detail" };
 
+/** Loads the job from the URL and preserves the list filters in the back link. */
 export default async function JobDetail({ params, searchParams }: PageProps<"/jobs/[id]">) {
   await connection();
   const [{ id }, query] = await Promise.all([params, searchParams]);

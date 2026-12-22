@@ -7,6 +7,7 @@ export const JOBS_PER_PAGE = 6;
 export type JobFilters = { query: string; stacks: string[]; locations: string[] };
 export type JobsView = JobFilters & { page: number };
 
+/** Builds sorted technology options with lowercase keys and readable labels. */
 export function getTechStackOptions(jobs: readonly JobSummary[]) {
   return new Map(
     jobs
@@ -16,11 +17,13 @@ export function getTechStackOptions(jobs: readonly JobSummary[]) {
   );
 }
 
+/** Normalizes a location for matching and groups entries such as Remote (UK) under Remote. */
 function locationKey(location: string) {
   const normalized = location.trim().toLowerCase();
   return /^remote\b/.test(normalized) ? "remote" : normalized;
 }
 
+/** Builds unique location options, with Remote first and other locations alphabetical. */
 export function getLocationOptions(jobs: readonly JobSummary[]) {
   const locations = new Map<string, string>();
   for (const { location } of jobs) {
@@ -36,6 +39,7 @@ export function getLocationOptions(jobs: readonly JobSummary[]) {
   );
 }
 
+/** Reads search, filters, and page from the URL, cleaning values and applying defaults. */
 export function readJobsView(params: SearchParams): JobsView {
   const page = typeof params.page === "string" ? Number(params.page) : 1;
   const stacks = typeof params.stack === "string" ? [params.stack] : (params.stack ?? []);
@@ -53,6 +57,7 @@ export function readJobsView(params: SearchParams): JobsView {
   };
 }
 
+/** Adds the current filters and page to a link so the results view can be restored. */
 export function jobHref(path: string, { query, stacks, locations, page }: JobsView): string {
   const params = new URLSearchParams();
   if (query) params.set("q", query);
@@ -62,6 +67,7 @@ export function jobHref(path: string, { query, stacks, locations, page }: JobsVi
   return params.size ? `${path}?${params}` : path;
 }
 
+/** Applies all filter groups before slicing the requested page and calculating its counts. */
 export function getJobsPage(jobs: readonly JobSummary[], view: JobsView) {
   const query = view.query.trim().toLowerCase();
   const stacks = new Set(view.stacks);

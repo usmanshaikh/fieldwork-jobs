@@ -23,6 +23,7 @@ type JobSummaryRow = Pick<
 
 let database: DatabaseSync | undefined;
 
+/** Opens SQLite on first use, seeds missing sample jobs, and reuses the connection. */
 function openDatabase() {
   if (database) return database;
 
@@ -74,6 +75,7 @@ function openDatabase() {
   }
 }
 
+/** Converts a SQLite row to the fields used by the jobs list and its filters. */
 function toSummary(row: JobSummaryRow): JobSummary {
   return {
     id: row.id,
@@ -84,6 +86,7 @@ function toSummary(row: JobSummaryRow): JobSummary {
   };
 }
 
+/** Reads job summaries, with the most recently posted jobs ahead of the samples. */
 export function listJobs(): JobSummary[] {
   const rows = openDatabase()
     .prepare(
@@ -96,6 +99,7 @@ export function listJobs(): JobSummary[] {
   return rows.map(toSummary);
 }
 
+/** Reads a job's full details by ID, or returns undefined when no job matches. */
 export function findJob(id: number): Job | undefined {
   const row = openDatabase().prepare("SELECT * FROM jobs WHERE id = ?").get(id) as
     JobRow | undefined;
@@ -108,6 +112,7 @@ export function findJob(id: number): Job | undefined {
   };
 }
 
+/** Inserts a validated job with bound parameters and returns its new SQLite ID. */
 export function createJob(job: NewJob): number {
   const result = openDatabase()
     .prepare(

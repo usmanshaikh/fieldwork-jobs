@@ -2,6 +2,7 @@ import { Skeleton } from "@/components/skeleton";
 import styles from "@/styles/job-detail.module.scss";
 import ui from "@/styles/ui.module.scss";
 
+/** Shows the detail skeleton while Next.js prepares the job page for this route. */
 export default function LoadingJob() {
   return (
     <main id="main-content" className={ui.page}>

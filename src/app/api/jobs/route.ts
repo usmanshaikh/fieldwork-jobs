@@ -5,6 +5,7 @@ import { createJob } from "../../../lib/jobs-db.ts";
 const maxBodyBytes = 64 * 1024;
 const invalidJson = "Send the job as valid JSON.";
 
+/** Reads JSON in chunks and returns an error response if the body is invalid or too large. */
 async function readJobBody(request: Request): Promise<{ body: unknown } | Response> {
   const contentType = request.headers.get("content-type")?.split(";", 1)[0].trim().toLowerCase();
   if (contentType !== "application/json") {
@@ -40,6 +41,7 @@ async function readJobBody(request: Request): Promise<{ body: unknown } | Respon
   }
 }
 
+/** Validates a job submission, saves it to SQLite, and returns its ID with a 201 response. */
 export async function POST(request: Request) {
   const payload = await readJobBody(request);
   if (payload instanceof Response) return payload;

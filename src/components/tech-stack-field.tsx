@@ -17,6 +17,7 @@ type TechStackFieldProps = {
   error?: string;
 };
 
+/** Suggests existing technologies and allows new ones to be added as removable chips. */
 export function TechStackField({
   options,
   value,

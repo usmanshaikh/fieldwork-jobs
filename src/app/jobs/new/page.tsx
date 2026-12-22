@@ -29,6 +29,7 @@ export default function AddJobPage() {
   );
 }
 
+/** Builds technology and location suggestions from jobs already saved in SQLite. */
 async function AddJobFormWithOptions() {
   await connection();
   const jobs = listJobs();

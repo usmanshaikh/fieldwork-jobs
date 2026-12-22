@@ -17,6 +17,7 @@ const applySchema = z.object({
   note: z.string().trim().max(1000, "Use 1,000 characters or fewer."),
 });
 
+/** Manages the Apply dialog and the job and application confirmation toasts. */
 export function JobActions({ title, jobAdded }: { title: string; jobAdded: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const applyButton = useRef<HTMLButtonElement>(null);
@@ -59,6 +60,7 @@ export function JobActions({ title, jobAdded }: { title: string; jobAdded: boole
     applyButton.current?.focus();
   };
 
+  /** Simulates a submission in the browser and confirms it if the dialog is still open. */
   const submitApplication = async () => {
     const submission = ++attempt.current;
     await new Promise((resolve) => window.setTimeout(resolve, 350));

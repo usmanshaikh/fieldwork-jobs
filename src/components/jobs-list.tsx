@@ -90,6 +90,7 @@ function FilterControls({
   );
 }
 
+/** Renders job summaries and keeps the active filters and page in the URL. */
 export function JobsList({ jobs }: { jobs: JobSummary[] }) {
   const searchParams = useSearchParams();
   const resultsStart = useRef<HTMLParagraphElement>(null);
@@ -101,6 +102,7 @@ export function JobsList({ jobs }: { jobs: JobSummary[] }) {
   });
   const [view, showView] = useOptimistic(urlView);
 
+  /** Updates results immediately while Next.js picks up the new URL. */
   const updateView = (next: JobsView, historyMode: "replace" | "push") => {
     startTransition(() => {
       showView(next);
@@ -110,6 +112,7 @@ export function JobsList({ jobs }: { jobs: JobSummary[] }) {
     });
   };
 
+  /** Returns to page one when a filter changes the set of matching jobs. */
   const changeFilters = (next: JobFilters) => {
     updateView({ ...next, page: 1 }, "replace");
   };
@@ -119,6 +122,7 @@ export function JobsList({ jobs }: { jobs: JobSummary[] }) {
     resultsStart.current?.focus({ preventScroll: true });
   };
 
+  /** Adds the selected page to browser history and moves focus to the results. */
   const changePage = (page: number) => {
     updateView({ ...view, page }, "push");
     resultsStart.current?.focus({ preventScroll: true });

@@ -5,6 +5,7 @@ import { listJobs } from "@/lib/jobs-db";
 import { keepSkeletonVisible } from "@/lib/loading";
 import ui from "@/styles/ui.module.scss";
 
+/** Renders the Open roles heading while the results section loads. */
 export default function Home() {
   return (
     <main id="main-content" className={ui.page}>
@@ -16,6 +17,7 @@ export default function Home() {
   );
 }
 
+/** Reads job summaries at request time and passes them to the interactive list. */
 async function OpenRoles() {
   await connection();
   const loading = keepSkeletonVisible();
